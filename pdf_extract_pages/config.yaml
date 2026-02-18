@@ -1,0 +1,4 @@
+input_dir: "./data/pdf/ListaElectores1342/01"
+output_dir: "./data/output_ListaElectores134"
+pages: "1-2"
+suffix: "output"

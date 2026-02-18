@@ -1,0 +1,4 @@
+input_dir: "./data/pdf/wActas1342/01"
+output_dir: "./data/output"
+pages: " 1-10, 31-38, 59-66, 87-94, 115-122"
+suffix: "output"
